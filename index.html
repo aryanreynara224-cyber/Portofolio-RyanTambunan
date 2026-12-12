@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Aryan Reynara Tambunan — Mahasiswa Manajemen Informatika & Web Developer" />
+  <title>Portofolio | Aryan Reynara Tambunan</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header & Navigasi Semantik -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navigasi Utama">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Ryan<span class="brand-accent">Tamb</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Buka menu navigasi"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">Tentang</a></li>
+          <li><a href="#skills" class="nav-link">Keahlian</a></li>
+          <li><a href="#experience" class="nav-link">Perjalanan</a></li>
+          <li><a href="#contact" class="nav-link">Kontak</a></li>
+        </ul>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Ubah tema warna"
+          title="Ganti tema gelap/terang"
+        >
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Konten Utama -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <h1 class="hero-title">
+            Halo, saya <br/><span class="text-gradient">Aryan Reynara Tambunan</span>.<br />
+            Belajar membangun web yang rapi dan mudah dipahami.
+          </h1>
+          <p class="hero-subtitle">
+            Mahasiswa D3 Manajemen Informatika di Universitas Sriwijaya yang membiasakan diri
+            memahami dasar pemrograman secara bertahap dan menguji pemahaman lewat proyek latihan.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">Tentang Saya</a>
+            <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+          </div>
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt>Pendekatan</dt>
+              <dd>Bertahap &amp; Rapi</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Fokus</dt>
+              <dd>Web &amp; Logika</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Fase</dt>
+              <dd>Eksplorasi Aktif</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Kartu Ringkasan Profil">
+          <div class="profile-avatar">
+            <img
+              src="./assets/profile.jpeg"
+              alt="Foto profil Aryan Reynara Tambunan"
+            />
+          </div>
+          <h2 class="profile-name">Aryan Reynara</h2>
+          <p class="profile-role">Information Management Student &amp; Web Learner</p>
+          <ul class="profile-meta">
+            <li>📍 Palembang &amp; Indralaya, Sumatera Selatan</li>
+            <li>🎓 D3 Manajemen Informatika — Universitas Sriwijaya</li>
+            <li>💻 HTML, CSS, JavaScript, Python &amp; Dasar DevOps</li>
+          </ul>
+          <div class="profile-socials">
+            <a href="https://github.com/aryanreynara224-cyber" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/aryanreynara/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:aryanreynara224@gmail.com">Email</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">Tentang Saya</span>
+          <h2 class="section-title">Belajar Pelan-Pelan dari Fondasi</h2>
+        </header>
+
+        <div class="about-grid">
+          <article class="about-text reveal">
+            <p>
+              Saya terbiasa belajar pemrograman dengan urutan yang jelas: memahami cara kerja dasar
+              terlebih dahulu, menulis kode secara mandiri, lalu mengecek bagian mana yang masih
+              bisa diperbaiki ketika muncul kendala. Buat saya, memahami alur jauh lebih penting
+              daripada sekadar menyalin potongan kode yang belum benar-benar dimengerti.
+            </p>
+            <p>
+              Di luar jam kuliah di Universitas Sriwijaya, saya banyak melatih pemahaman lewat
+              proyek-proyek latihan kecil—mulai dari menyusun tata letak antarmuka web, merapikan
+              struktur file, hingga mencoba konsep baru seperti Python, dasar AI/machine learning,
+              jaringan komputer, dan alur kerja DevOps.
+            </p>
+          </article>
+
+          <div class="about-highlights reveal">
+            <article class="highlight-card">
+              <h3>Langkah Bertahap</h3>
+              <p>Membiasakan diri memahami konsep dasar dulu sebelum melompat ke fitur yang lebih kompleks.</p>
+            </article>
+            <article class="highlight-card">
+              <h3>Latihan Lewat Proyek</h3>
+              <p>Menguji teori lewat latihan nyata dan evaluasi kode saat menemukan bug atau bagian yang kurang rapi.</p>
+            </article>
+            <article class="highlight-card">
+              <h3>Catatan &amp; Evaluasi</h3>
+              <p>Menyimpan pembelajaran, sertifikasi, dan progres agar arah belajar tetap terukur.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">Keahlian</span>
+          <h2 class="section-title">Hal-Hal yang Sedang Saya Tekuni</h2>
+        </header>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Pengalaman / Pendidikan -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">Perjalanan</span>
+          <h2 class="section-title">Pendidikan &amp; Catatan Belajar</h2>
+        </header>
+
+        <div class="timeline" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">Kontak</span>
+          <h2 class="section-title">Terbuka untuk Diskusi &amp; Belajar Bareng</h2>
+          <p>
+            Kalau ingin bertukar pikiran soal pemrograman web, tugas kuliah, atau sekadar
+            berbagi cerita proses belajar, silakan kirim pesan lewat formulir atau hubungi
+            melalui kanal di bawah ini.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:aryanreynara224@gmail.com">aryanreynara224@gmail.com</a>
+            </li>
+            <li>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/aryanreynara224-cyber" target="_blank" rel="noopener noreferrer">github.com/aryanreynara224-cyber</a>
+            </li>
+            <li>
+              <strong>Instagram:</strong>
+              <a href="https://www.instagram.com/ryan_reynara/" target="_blank" rel="noopener noreferrer">@ryan_reynara</a>
+            </li>
+            <li>
+              <strong>Lokasi:</strong>
+              <span id="location-text">Palembang, Sumatera Selatan, Indonesia</span>
+            </li>
+          </ul>
+
+          <!-- Peta Google Maps (Area Umum Kota Palembang) -->
+          <div class="map-card">
+            <div class="map-header">
+              <span class="map-title">Peta Wilayah</span>
+              <div class="map-actions">
+                <button type="button" class="map-btn" id="copy-location-btn">Salin Wilayah</button>
+                <a
+                  href="https://www.google.com/maps/place/Palembang,+Kota+Palembang,+Sumatera+Selatan"
+                  id="open-gmaps-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="map-btn map-btn-accent"
+                >
+                  Buka Maps ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="map-frame-wrapper">
+              <iframe
+                id="gmaps-iframe"
+                title="Peta wilayah Palembang, Sumatera Selatan"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127504.44544099864!2d104.6805617!3d-2.9547949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3b75e8fc27a3e3%3A0x3039d80b220d0c0!2sPalembang%2C%20Kota%20Palembang%2C%20Sumatera%20Selatan!5e0!3m2!1sid!2sid!4v1700000000000"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <p class="map-feedback" id="map-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="sender-name">Nama Lengkap</label>
+            <input type="text" id="sender-name" name="name" placeholder="Masukkan nama Anda" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Alamat Email</label>
+            <input type="email" id="sender-email" name="email" placeholder="nama@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Pesan</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer section-alt">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Aryan Reynara Tambunan. Dibangun dengan HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
