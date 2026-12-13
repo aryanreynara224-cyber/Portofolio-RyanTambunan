@@ -39,13 +39,14 @@ export const timelineData = [
     description:
       "Menjalani perkuliahan bidang manajemen informatika sambil membiasakan diri belajar mandiri lewat latihan kode dan proyek kecil."
   },
+
   {
-    period: "Juni 2026",
-    title: "Belajar Dasar-dasar DevOps, Machine Learning & Jaringan Komputer",
+    period: "Februari 2026",
+    title: "Belajar Dasar AI",
     organization: "Dicoding Indonesia",
-    description:
-      "Menuntaskan kelas dasar DevOps, machine learning untuk pemula, serta jaringan komputer untuk pemula guna memperluas pemahaman alur kerja sistem dan infrastruktur."
+    description : "Mempelajari konsep fundamental kecerdasan buatan, perkembangan teknologi AI, dan gambaran penerapannya."
   },
+
   {
     period: "April 2026",
     title: "Memulai Pemrograman dengan Python",
@@ -53,11 +54,28 @@ export const timelineData = [
     description:
       "Memperkuat pemahaman sintaks dan logika pemrograman dasar melalui latihan terstruktur menggunakan Python."
   },
+
   {
-    period: "Februari 2026",
-    title: "Belajar Dasar AI",
+    period: "Juni 2026",
+    title: "Belajar Dasar-dasar DevOps",
     organization: "Dicoding Indonesia",
     description:
-      "Mempelajari konsep fundamental kecerdasan buatan, perkembangan teknologi AI, dan gambaran penerapannya."
+      "Mempelajari budaya, praktik, dan metodologi DevOps untuk memahami alur kolaborasi pengembangan serta pengelolaan sistem secara lebih terstruktur."
+  },
+
+  {
+    period: "Juni 2026",
+    title: "Belajar Jaringan Komputer Untuk Pemula",
+    organization: "Dicoding Indonesia",
+    description: "Memahami konsep dasar jaringan komputer dan protokol jaringan sebagai fondasi untuk melihat bagaimana data saling terhubung dan berpindah."
+  },
+
+  {
+    period : "Juni 2026",
+    title: "Belajar Machine Learning Untuk Pemula",
+    organization: "Dicoding Indonesia",
+    description: "Mengenal dasar-dasar machine learning serta pendekatan supervised dan unsupervised learning melalui latihan pemodelan sederhana."
   }
+
+ 
 ];
